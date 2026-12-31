@@ -8,6 +8,8 @@ Back up JCI and the USB contents. Park in P, apply the parking brake and
 keep power stable. If compatibility is uncertain, stop.
 
 Install
+Choose Code → Download ZIP on GitHub and extract it on your computer.
+Keep the full source archive off the USB drive.
 1. Open the Beta9 source tree on your computer. Copy only mazda-monitor-beta9
    from tweaks into the existing tweaks directory on the prepared drive.
    Preserve file permissions. Check for this exact path from the USB root

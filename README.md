@@ -1,12 +1,13 @@
 # Mazda Monitor
 
-**English** · [Русский](README.ru.md) · [USB setup](START-EN.txt) · [Controls](tweaks/mazda-monitor-beta9/README.md)
+**English** · [Русский](README.ru.md) · [USB setup](START-EN.txt) · [Controls](tweaks/mazda-monitor-beta9/README.md) · [Gallery · 20 screenshots](docs/gallery.md)
 
 Turn the Mazda Connect screen into a second instrument panel. Check coolant temperature after a cold start, see which gear the automatic transmission has selected, or watch the lights change on a silver Mazda6.
 
 ![Grand Touring II with high beams on](docs/01.jpg)
 
 **Beta9 · 0.9.1 · Experimental**
+
 Desktop captures at 800 × 480 use simulated readings. In-car verification of this build is pending. Use while parked and rely on the factory instruments for warnings.
 
 ## Does it fit my car?
@@ -23,9 +24,21 @@ The target is a **2016 Mazda6 Grand Touring**, North America, 2.5 automatic, wit
 | --- | --- |
 | ![Cutaway dashboard](docs/14.jpg) | ![Large digital speed display](docs/15.jpg) |
 
+## Dashboard examples
+
+| Cold start · 33 °C | CarPlay track and D6 |
+| --- | --- |
+| [![Cold start · 33 °C](docs/cold.jpg)](docs/cold.jpg) | [![CarPlay track and D6](docs/media.jpg)](docs/media.jpg) |
+
+| Braking and stop lamps | Wipers and fog lights |
+| --- | --- |
+| [![Braking and stop lamps](docs/brake.jpg)](docs/brake.jpg) | [![Wipers and fog lights](docs/fog.jpg)](docs/fog.jpg) |
+
+[Gallery · 20 screenshots](docs/gallery.md)
+
 ## First launch
 
-1. Follow the [USB guide](START-EN.txt). The module lives in [tweaks/mazda-monitor-beta9](tweaks/mazda-monitor-beta9/). No packaged release is included here.
+1. Choose **Code → Download ZIP** on the repository page and extract the source on your computer. Follow the [USB guide](START-EN.txt). The module lives in [tweaks/mazda-monitor-beta9](tweaks/mazda-monitor-beta9/). No packaged release is included here.
 2. Open **Applications → Mazda Monitor beta9**. The first launch uses English, km/h and °C.
 3. On Overview, push the Commander **up** to cycle English → Українська → Русский. Press the knob to change units independently.
 4. Push **down** or tap the gear icon. Choose **Theme** to try all three dashboards. Rotate to highlight an option and press to change it.
