@@ -35,3 +35,4 @@ Andere Modelle, Regionen und Firmwareversionen wurden noch nicht geprüft. Die B
 | USB-Installation | [EN](../START-EN.txt) | [RU](../START-RU.txt) |
 | Bedienung | [EN](../tweaks/mazda-monitor-beta10/README.md) | [RU](../tweaks/mazda-monitor-beta10/README.ru.md) |
 | Bildergalerie · 20 | [EN](gallery.md) | [RU](gallery.ru.md) |
+| Lizenz | [EN](../LICENSE) | [RU](../LICENSE.ru.md) |

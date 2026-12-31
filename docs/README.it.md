@@ -35,3 +35,4 @@ Altri modelli, regioni e versioni del firmware non sono stati verificati. Le imm
 | Installazione da USB | [EN](../START-EN.txt) | [RU](../START-RU.txt) |
 | Comandi | [EN](../tweaks/mazda-monitor-beta10/README.md) | [RU](../tweaks/mazda-monitor-beta10/README.ru.md) |
 | Galleria · 20 | [EN](gallery.md) | [RU](gallery.ru.md) |
+| Licenza | [EN](../LICENSE) | [RU](../LICENSE.ru.md) |

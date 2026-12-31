@@ -1,53 +1,45 @@
 English | Русский → START-RU.txt
 
-Beta10 · 0.10.0 · Mazda6 GT 2016 NA · CMU 74.00.324 NA N
-Use a prepared MZD v74 Tweaks 2.0.0 USB drive with GUI API 2.
-Back up JCI and USB. Park in P, apply the parking brake and keep power stable.
-Keep Beta9 for rollback. Copy only tweaks/mazda-monitor-beta10 into USB tweaks.
-Check /tweaks/mazda-monitor-beta10/manifest.conf and assets/languages.js.
-Select Interface → Mazda Monitor beta10 → Install in the installer.
-Stop on errors. Wait for completion and restart when prompted.
-Open Applications → Mazda Monitor beta10. Allow up to six seconds.
-Push Up on Overview, rotate and press to select a language. Back cancels.
-To update, uninstall Beta10 and install the replacement. For rollback choose
-Uninstall for Beta10 alone. Do not use Scripts Runner.
+MAZDA MONITOR BETA10 · 0.10.0 · EXPERIMENTAL
+Desktop tested only. Use while parked. Rely on the factory instruments.
+Target: 2016 Mazda6 GT, North America, 2.5 AT, CMU 74.00.324 NA N.
+Other configurations are unverified. Stop if you cannot confirm compatibility.
 
-Earlier version
+1. Prepare the installer
+You need MZD v74 Tweaks 2.0.0 with GUI API 2. Beta9 is optional.
+The Beta10 ZIP contains only the add-on and guides. A blank drive won't work.
+Back up your USB files first. For a new drive, use the 2.0.0 guide below.
+Check that tweaks/ and lib/ are at the root of the prepared USB drive.
+Park in P, apply the parking brake and maintain stable power. Before installing,
+use Tools → Backup JCI in MZD Tweaks and keep a verified backup.
+https://github.com/piotrmocko/mzd-v74-tweaks/blob/2.0.0/wiki/Getting-started.md
 
-MAZDA MONITOR BETA9 0.9.1
-English | Русский → START-RU.txt
+2. Download the release asset Mazda-Monitor-Beta10-0.10.0.zip
+https://github.com/dmitrybax89/Mazda-Monitor/releases/tag/v0.10.0
+Skip Source code and Code → Download ZIP for installation.
+Extract on your computer. Copy only the mazda-monitor-beta10 folder from
+the extracted tweaks/ directory into the existing tweaks/ directory on USB.
+Preserve permissions. Check these paths from the USB root:
+/tweaks/mazda-monitor-beta10/manifest.conf
+/tweaks/mazda-monitor-beta10/assets/languages.js
+/tweaks/mazda-monitor-beta10/run.sh
+/tweaks/mazda-monitor-beta10/reset.sh
 
-Before you start
-Use only the target configuration in README.md. You need an already prepared
-MZD v74 Tweaks 2.0.0 USB drive with GUI API 2. A blank drive will not work.
-Back up JCI and the USB contents. Park in P, apply the parking brake and
-keep power stable. If compatibility is uncertain, stop.
+3. Install and check
+Safely eject the drive. Once Mazda Connect is ready, insert it and choose
+Interface → Mazda Monitor beta10 → Install. Keep checks enabled.
+Do not use Scripts Runner. Keep power and USB connected until completion.
+Stop on errors. Follow the installer restart prompts.
+Open Applications → Mazda Monitor beta10. Allow up to six seconds for startup.
+On Overview, push Up, rotate and press to select a language. Back cancels.
+Press on Overview to change units. Push Down for Settings.
+Check P and RPM against the cluster. Reopen to check language and units.
+After 30 seconds check Trip for errors. Stop using the app if it stalls,
+readings disagree or audio cuts out. Never post raw logs, VIN or location.
 
-Install
-Choose Code → Download ZIP on GitHub and extract it on your computer.
-Keep the full source archive off the USB drive.
-1. Open the Beta9 source tree on your computer. Copy only mazda-monitor-beta9
-   from tweaks into the existing tweaks directory on the prepared drive.
-   Preserve file permissions. Check for this exact path from the USB root
-   /tweaks/mazda-monitor-beta9/manifest.conf
-   The same folder must contain assets, run.sh and reset.sh.
-2. Safely eject the drive and connect it to the car. Open the Tweaks installer.
-   Choose Interface → Mazda Monitor beta9 → Install. Keep validation enabled.
-   Never run the scripts individually or use Scripts Runner.
-3. Wait for completion. Leave power and USB connected during installation.
-   Stop on a validation or write error. Follow the CMU restart prompts.
-4. Open Applications → Mazda Monitor beta9. Allow up to six seconds for the intro.
-   Push Up on Overview to change language, press to change units and push Down
-   for Settings. Back returns one level and closes the app from Overview.
-
-Check
-Compare P and RPM with the cluster. Switch themes and languages, then close and
-reopen. Check Trip after 30 seconds for errors. If the app freezes, readings
-disagree or audio cuts out, stop using it. Report steps and only redacted photos.
-
-Update or remove
-Keep the previous module on your computer. Uninstall the installed Beta9 using
-Interface → Mazda Monitor beta9 → Uninstall and follow restart prompts.
-For an update, replace only the Beta9 folder on USB and repeat installation.
-To roll back, reinstall the saved version. Beta8 has a separate entry.
+4. Update or remove
+Keep your previous module on your computer. With the installed version on USB,
+choose Interface → Mazda Monitor beta10 → Uninstall and follow restart prompts.
+For an update, replace the Beta10 folder on USB and repeat installation.
+To roll back, open Beta9 if already installed or reinstall your saved version.
 Deleting files from USB alone does not uninstall the app.

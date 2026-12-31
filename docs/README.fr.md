@@ -35,3 +35,4 @@ Les autres modèles, régions et versions du micrologiciel restent à vérifier.
 | Installation par USB | [EN](../START-EN.txt) | [RU](../START-RU.txt) |
 | Commandes | [EN](../tweaks/mazda-monitor-beta10/README.md) | [RU](../tweaks/mazda-monitor-beta10/README.ru.md) |
 | Galerie · 20 | [EN](gallery.md) | [RU](gallery.ru.md) |
+| Licence | [EN](../LICENSE) | [RU](../LICENSE.ru.md) |

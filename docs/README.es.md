@@ -35,3 +35,4 @@ No se han verificado otros modelos, regiones ni versiones de firmware. Las captu
 | Instalación por USB | [EN](../START-EN.txt) | [RU](../START-RU.txt) |
 | Controles | [EN](../tweaks/mazda-monitor-beta10/README.md) | [RU](../tweaks/mazda-monitor-beta10/README.ru.md) |
 | Galería · 20 | [EN](gallery.md) | [RU](gallery.ru.md) |
+| Licencia | [EN](../LICENSE) | [RU](../LICENSE.ru.md) |

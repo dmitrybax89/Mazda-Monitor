@@ -35,3 +35,4 @@ Alte modele, regiuni și versiuni de firmware nu au fost verificate. Capturile f
 | Instalare prin USB | [EN](../START-EN.txt) | [RU](../START-RU.txt) |
 | Comenzi | [EN](../tweaks/mazda-monitor-beta10/README.md) | [RU](../tweaks/mazda-monitor-beta10/README.ru.md) |
 | Galerie · 20 | [EN](gallery.md) | [RU](gallery.ru.md) |
+| Licență | [EN](../LICENSE) | [RU](../LICENSE.ru.md) |

@@ -35,3 +35,4 @@ Mazda6 Grand Touring 2016 · NA · 2.5 AT · CMU `74.00.324 NA N` · [MZD v74 Tw
 | Встановлення з USB | [EN](../START-EN.txt) | [RU](../START-RU.txt) |
 | Керування | [EN](../tweaks/mazda-monitor-beta10/README.md) | [RU](../tweaks/mazda-monitor-beta10/README.ru.md) |
 | Галерея · 20 | [EN](gallery.md) | [RU](gallery.ru.md) |
+| Ліцензія | [EN](../LICENSE) | [RU](../LICENSE.ru.md) |

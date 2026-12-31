@@ -1,6 +1,6 @@
 # Mazda Monitor beta9 · 0.9.1
 
-**English** | [Русский](README.ru.md) · [Installation and removal](../../START-EN.txt) · [Gallery · 20 screenshots](../../docs/gallery.md)
+**English** | [Русский](README.ru.md) · [Installation and removal](../../docs/beta9-START-EN.txt) · [Gallery · 20 screenshots](../../docs/gallery.md)
 
 ## Commander and touch
 
@@ -42,4 +42,4 @@ Rotate to move through settings. Press to change the focused option. English →
 - **No readings?** A dash means unavailable. Reopen while parked. If the problem persists, note the profile and Trip errors. Short changes can be missed.
 - **Why does the gauge differ?** Fuel and low beams are estimates. The fuel display turns amber below 15%. Coolant colors below 50 °C, at 105–110 °C and above 110 °C are blue, amber and red respectively. These are display conventions, not verified factory warning thresholds.
 - **Doors, trunk, parking brake or SPORT?** Beta9 does not provide reliable live status for these. Use the factory indicators. Do not interpret PAD fields as pad wear percentages.
-- **Missing from Applications?** Check the USB folder level, installation status and requested reboot. Stop on installer errors and follow the [rollback steps](../../START-EN.txt).
+- **Missing from Applications?** Check the USB folder level, installation status and requested reboot. Stop on installer errors and follow the [rollback steps](../../docs/beta9-START-EN.txt).

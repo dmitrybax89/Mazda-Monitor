@@ -1,5 +1,7 @@
 # Mazda Monitor beta10 · 0.10.0
 
+Mazda6 GT 2016 NA · 2.5 AT · CMU 74.00.324 NA N
+
 **English** | [Русский](README.ru.md)
 
 ## Beta10 · 0.10.0 · 13 languages
@@ -12,17 +14,9 @@ On Overview, push the Commander up, rotate to a language and press to confirm. Y
 
 ### Installation
 
-Mazda6 GT 2016 NA · CMU 74.00.324 NA N
+Follow the [Beta10 USB guide](../../START-EN.txt) for installation, checks, updates and removal. The [release ZIP](https://github.com/dmitrybax89/Mazda-Monitor/releases/tag/v0.10.0) requires a prepared [MZD v74 Tweaks 2.0.0 drive](https://github.com/piotrmocko/mzd-v74-tweaks/blob/2.0.0/wiki/Getting-started.md) with GUI API 2. Beta9 is optional.
 
-Use a prepared MZD v74 Tweaks 2.0.0 USB drive with GUI API 2. Back up JCI and USB. Park in P, apply the parking brake and keep power stable. Keep Beta9 for rollback.
-
-1. Copy only tweaks/mazda-monitor-beta10 into USB tweaks. Check /tweaks/mazda-monitor-beta10/manifest.conf and assets/languages.js.
-2. Select Interface → Mazda Monitor beta10 → Install in the installer. Stop on errors. Wait for completion and restart when prompted.
-3. Open Applications → Mazda Monitor beta10. Allow up to six seconds. Push Up on Overview, rotate and press to select a language. Back cancels.
-
-To update, uninstall Beta10 and install the replacement. For rollback choose Uninstall for Beta10 alone. Do not use Scripts Runner.
-
-While parked, check accented characters and reopen to verify persistence. Compare the display with the cluster after 30 seconds. If glyphs are missing, readings differ or the app stalls, save a redacted photo and roll back to Beta9.
+While parked, check accented characters and reopen to verify persistence. Compare the display with the cluster after 30 seconds. If glyphs are missing, readings differ or the app stalls, save a redacted photo and uninstall Beta10.
 
 ## Commander and touch
 

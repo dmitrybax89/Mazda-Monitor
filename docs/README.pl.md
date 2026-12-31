@@ -35,3 +35,4 @@ Nie sprawdzono innych modeli, regionów ani wersji oprogramowania. Zrzuty ekranu
 | Instalacja z USB | [EN](../START-EN.txt) | [RU](../START-RU.txt) |
 | Obsługa | [EN](../tweaks/mazda-monitor-beta10/README.md) | [RU](../tweaks/mazda-monitor-beta10/README.ru.md) |
 | Galeria · 20 | [EN](gallery.md) | [RU](gallery.ru.md) |
+| Licencja | [EN](../LICENSE) | [RU](../LICENSE.ru.md) |

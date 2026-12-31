@@ -1,0 +1,83 @@
+Mazda Monitor Personal Non-Commercial Use License
+Version 1.0
+
+Copyright © 2026 Dmitry Ivanov. All rights reserved except as granted below.
+
+1. Scope
+
+This license covers only the original Mazda Monitor code, documentation and
+artwork that Dmitry Ivanov (the author) owns and makes available under these
+terms. It also covers the author's corresponding material in the official
+Beta9 0.9.1 and Beta10 0.10.0 downloads. Third-party materials are excluded.
+The English text governs if the Russian translation differs.
+
+2. Personal use
+
+The author grants you, as an individual, a worldwide, royalty-free,
+non-exclusive, non-transferable license to download, study, copy, back up,
+run and privately modify the covered material for personal, non-commercial
+use. You may install it on vehicles you own or personally use with the
+owner's permission. Keep copyright, license and attribution notices intact.
+
+3. Sharing and contributions
+
+You may share links to the official repository and releases, report issues,
+and use GitHub forks and branches to submit proposed changes to the official
+repository by pull request. You may share the changes on GitHub as needed
+for that purpose. These terms do not limit rights granted separately under
+GitHub's Terms of Service, including rights to view and fork public content.
+
+By submitting a contribution, you confirm you have permission to submit it
+and license it under these terms. You retain your copyright and authorize
+the author to review, integrate, modify and distribute your contribution
+as part of Mazda Monitor under this license. A pull request grants no
+permission to change the official repository directly.
+
+4. Restrictions
+
+Except as allowed above, you need prior written permission from the author to
+
+- distribute copies, modified builds or repackaged versions to others,
+  including by uploading mirrors or bundling the software with a product,
+- publish a renamed version or present the project as your own, or
+- use the covered material commercially, including selling copies, charging
+  for installation, offering a paid service using it, or including it in
+  a commercial product.
+
+These restrictions apply only to the covered material. They do not restrict
+independent work, rights granted by third parties, or uses permitted by law
+without the author's permission. No trademark rights are granted.
+
+5. Third-party notices
+
+Mazda Monitor is independent of Mazda. Mazda names and marks belong to
+their respective owners. MZD v74 Tweaks 2.0.0 is a separate prerequisite.
+Its GUI API and DriveDash served as technical references. Project-authored
+MZD Tweaks material is licensed by its authors under CC BY-NC-SA 4.0.
+Third-party components retain their own terms. This license does not replace
+those terms or impose additional restrictions on that material.
+
+MZD v74 Tweaks by piotrmocko and contributors
+https://github.com/piotrmocko/mzd-v74-tweaks/tree/2.0.0
+https://github.com/piotrmocko/mzd-v74-tweaks/blob/2.0.0/LICENSE
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+6. Warranty and liability
+
+This experimental software is provided as is, without express or implied
+warranties, including merchantability, fitness for a particular purpose
+and non-infringement. To the extent permitted by law, the author and
+contributors are not liable for damages arising from installation, use
+or inability to use the software. Mandatory legal rights remain unaffected.
+Use the interface while parked and rely on factory instruments and warnings.
+
+7. Termination and permissions
+
+The permissions granted here end if you breach these terms. In that case,
+stop using and delete copies held solely under this license. Independent
+rights survive. For other uses, request written permission from the author
+through the official repository before proceeding.
+
+https://github.com/dmitrybax89/Mazda-Monitor
+
+English | [Русский](LICENSE.ru.md)
