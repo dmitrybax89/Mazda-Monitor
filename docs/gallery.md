@@ -1,8 +1,8 @@
-# Mazda Monitor · Beta9 gallery
+# Mazda Monitor · Dashboard gallery
 
 **English** · [Русский](gallery.ru.md) · [Home](../README.md)
 
-These desktop screenshots use simulated data. Select an image for the full 800 × 480 view. Most examples show the Russian interface. Temperature colors follow the app’s thresholds. Rely on the factory cluster for warnings.
+The 20 dashboard examples below are from Beta9. [See the Beta10 language picker](beta10-language.jpg). These desktop screenshots use simulated data. Select an image for the full 800 × 480 view. Most examples show the Russian interface. Temperature colors follow the app’s thresholds. Rely on the factory cluster for warnings.
 
 ## Dashboards and settings
 

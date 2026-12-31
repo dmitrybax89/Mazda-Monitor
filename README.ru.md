@@ -2,13 +2,19 @@
 
 [English](README.md) · **Русский** · [Українська](docs/README.uk.md) · [Español](docs/README.es.md) · [Deutsch](docs/README.de.md) · [Polski](docs/README.pl.md) · [Français](docs/README.fr.md) · [Italiano](docs/README.it.md) · [Português](docs/README.pt.md) · [Türkçe](docs/README.tr.md) · [Čeština](docs/README.cs.md) · [Română](docs/README.ro.md) · [Nederlands](docs/README.nl.md)
 
-[English](README.md) · **Русский** · [Установка с USB](START-RU.txt) · [Управление](tweaks/mazda-monitor-beta10/README.ru.md) · [Галерея · 20 снимков](docs/gallery.ru.md)
+[Установка с USB](START-RU.txt) · [Управление](tweaks/mazda-monitor-beta10/README.ru.md) · [Галерея · 20 снимков](docs/gallery.ru.md)
 
 Mazda Monitor превращает экран Mazda Connect в дополнительную приборку. После холодного запуска видно, как прогревается двигатель, какую передачу выбрала коробка и как на модели Mazda6 загораются фары.
 
+> **Перед загрузкой** · Сборка проверена только на компьютере. Целевая машина — Mazda6 GT 2016 (Северная Америка), 2.5 АКПП, CMU 74.00.324 NA N. Нужна [подготовленная флешка MZD v74 Tweaks 2.0.0](https://github.com/piotrmocko/mzd-v74-tweaks/blob/2.0.0/wiki/Getting-started.md) с GUI API 2. Beta9 устанавливать заранее не нужно.
+
 ![Grand Touring II с включённым дальним светом](docs/01.jpg)
 
-**[Скачать Beta10 · предварительная версия](https://github.com/dmitrybax89/Mazda-Monitor/releases/download/v0.10.0/Mazda-Monitor-Beta10-0.10.0.zip)** · [Beta9](tweaks/mazda-monitor-beta9/README.ru.md)
+*Примеры приборок сняты в Beta9 с демонстрационными данными. Экран выбора языка ниже — из Beta10.*
+
+**[Скачать Beta10 · предварительная версия](https://github.com/dmitrybax89/Mazda-Monitor/releases/download/v0.10.0/Mazda-Monitor-Beta10-0.10.0.zip)** · [Описание релиза](https://github.com/dmitrybax89/Mazda-Monitor/releases/tag/v0.10.0)
+
+Для установки скачайте ZIP по ссылке выше. **Code → Download ZIP** содержит весь репозиторий, включая демо для компьютера и [предыдущую версию Beta9](tweaks/mazda-monitor-beta9/README.ru.md).
 
 ## Beta10 · 0.10.0 · 13 языков
 

@@ -2,13 +2,19 @@
 
 **English** · [Русский](README.ru.md) · [Українська](docs/README.uk.md) · [Español](docs/README.es.md) · [Deutsch](docs/README.de.md) · [Polski](docs/README.pl.md) · [Français](docs/README.fr.md) · [Italiano](docs/README.it.md) · [Português](docs/README.pt.md) · [Türkçe](docs/README.tr.md) · [Čeština](docs/README.cs.md) · [Română](docs/README.ro.md) · [Nederlands](docs/README.nl.md)
 
-**English** · [Русский](README.ru.md) · [USB setup](START-EN.txt) · [Controls](tweaks/mazda-monitor-beta10/README.md) · [Gallery · 20 screenshots](docs/gallery.md)
+[USB setup](START-EN.txt) · [Controls](tweaks/mazda-monitor-beta10/README.md) · [Gallery · 20 screenshots](docs/gallery.md)
 
 Turn the Mazda Connect screen into a second instrument panel. Check coolant temperature after a cold start, see which gear the automatic transmission has selected, or watch the lights change on a silver Mazda6.
 
+> **Before downloading** · Desktop tested only. Target vehicle: 2016 Mazda6 GT (NA), 2.5 AT, CMU 74.00.324 NA N. You need a [prepared MZD v74 Tweaks 2.0.0 USB drive](https://github.com/piotrmocko/mzd-v74-tweaks/blob/2.0.0/wiki/Getting-started.md) with GUI API 2. Beta9 is optional.
+
 ![Grand Touring II with high beams on](docs/01.jpg)
 
-**[Download Beta10 · pre-release](https://github.com/dmitrybax89/Mazda-Monitor/releases/download/v0.10.0/Mazda-Monitor-Beta10-0.10.0.zip)** · [Beta9](tweaks/mazda-monitor-beta9/README.md)
+*Dashboard examples use simulated Beta9 data. The language picker below is from Beta10.*
+
+**[Download Beta10 · pre-release](https://github.com/dmitrybax89/Mazda-Monitor/releases/download/v0.10.0/Mazda-Monitor-Beta10-0.10.0.zip)** · [Release notes](https://github.com/dmitrybax89/Mazda-Monitor/releases/tag/v0.10.0)
+
+For installation use the ZIP above. **Code → Download ZIP** contains the whole repository, including the desktop demo and [legacy Beta9](tweaks/mazda-monitor-beta9/README.md).
 
 ## Beta10 · 0.10.0 · 13 languages
 
