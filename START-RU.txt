@@ -1,3 +1,20 @@
+English → START-EN.txt | Русский
+
+Beta10 · 0.10.0 · Mazda6 GT 2016 NA · CMU 74.00.324 NA N
+Для Beta10 нужна подготовленная флешка MZD v74 Tweaks 2.0.0, GUI API 2.
+Сохраните копии JCI и USB. На стоянке выберите P, включите стояночный
+тормоз и обеспечьте стабильное питание. Оставьте Beta9 для отката.
+Скопируйте только папку tweaks/mazda-monitor-beta10 в tweaks на флешке.
+Проверьте /tweaks/mazda-monitor-beta10/manifest.conf и assets/languages.js.
+В установщике выберите Interface → Mazda Monitor beta10 → Install.
+При ошибке остановитесь. Дождитесь завершения и перезагрузитесь по запросу.
+Откройте Applications → Mazda Monitor beta10. Подождите до 6 секунд.
+На «Обзоре» отклоните шайбу вверх, выберите язык и нажмите. Back отменяет.
+При обновлении удалите Beta10 через Uninstall и установите новую копию.
+Для отката удалите только Beta10. Не используйте Scripts Runner.
+
+Предыдущая версия
+
 MAZDA MONITOR BETA9 0.9.1
 English → START-EN.txt | Русский
 

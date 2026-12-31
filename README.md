@@ -6,6 +6,18 @@ Turn the Mazda Connect screen into a second instrument panel. Check coolant temp
 
 ![Grand Touring II with high beams on](docs/01.jpg)
 
+## Beta10 · 0.10.0 · 13 languages
+
+English · Українська · Русский · Español · Deutsch · Polski · Français · Italiano · Português · Türkçe · Čeština · Română · Nederlands
+
+On Overview, push the Commander up, rotate to a language and press to confirm. You can also tap **Settings → Language** or the language code on a detail tab. Back cancels the selection.
+
+[Setup and controls](tweaks/mazda-monitor-beta10/README.md) · [Desktop demo](tools/preview_beta10.html)
+
+For the demo, open the HTML in an extracted copy of the repository. Readings are simulated. Vehicle verification is pending.
+
+## Beta9 · previous version
+
 **Beta9 · 0.9.1 · Experimental**
 
 Desktop captures at 800 × 480 use simulated readings. In-car verification of this build is pending. Use while parked and rely on the factory instruments for warnings.
@@ -36,7 +48,7 @@ The target is a **2016 Mazda6 Grand Touring**, North America, 2.5 automatic, wit
 
 [Gallery · 20 screenshots](docs/gallery.md)
 
-## First launch
+## Beta9 first launch
 
 1. Choose **Code → Download ZIP** on the repository page and extract the source on your computer. Follow the [USB guide](START-EN.txt). The module lives in [tweaks/mazda-monitor-beta9](tweaks/mazda-monitor-beta9/). No packaged release is included here.
 2. Open **Applications → Mazda Monitor beta9**. The first launch uses English, km/h and °C.
