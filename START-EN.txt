@@ -1,3 +1,19 @@
+English | Русский → START-RU.txt
+
+Beta10 · 0.10.0 · Mazda6 GT 2016 NA · CMU 74.00.324 NA N
+Use a prepared MZD v74 Tweaks 2.0.0 USB drive with GUI API 2.
+Back up JCI and USB. Park in P, apply the parking brake and keep power stable.
+Keep Beta9 for rollback. Copy only tweaks/mazda-monitor-beta10 into USB tweaks.
+Check /tweaks/mazda-monitor-beta10/manifest.conf and assets/languages.js.
+Select Interface → Mazda Monitor beta10 → Install in the installer.
+Stop on errors. Wait for completion and restart when prompted.
+Open Applications → Mazda Monitor beta10. Allow up to six seconds.
+Push Up on Overview, rotate and press to select a language. Back cancels.
+To update, uninstall Beta10 and install the replacement. For rollback choose
+Uninstall for Beta10 alone. Do not use Scripts Runner.
+
+Earlier version
+
 MAZDA MONITOR BETA9 0.9.1
 English | Русский → START-RU.txt
 

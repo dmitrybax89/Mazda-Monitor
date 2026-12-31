@@ -2,15 +2,25 @@
 
 [English](README.md) · **Русский** · [Українська](docs/README.uk.md) · [Español](docs/README.es.md) · [Deutsch](docs/README.de.md) · [Polski](docs/README.pl.md) · [Français](docs/README.fr.md) · [Italiano](docs/README.it.md) · [Português](docs/README.pt.md) · [Türkçe](docs/README.tr.md) · [Čeština](docs/README.cs.md) · [Română](docs/README.ro.md) · [Nederlands](docs/README.nl.md)
 
-[Установка с USB](START-RU.txt) · [Управление](tweaks/mazda-monitor-beta9/README.ru.md) · [Галерея · 20 снимков](docs/gallery.ru.md)
+[English](README.md) · **Русский** · [Установка с USB](START-RU.txt) · [Управление](tweaks/mazda-monitor-beta10/README.ru.md) · [Галерея · 20 снимков](docs/gallery.ru.md)
 
 Mazda Monitor превращает экран Mazda Connect в дополнительную приборку. После холодного запуска видно, как прогревается двигатель, какую передачу выбрала коробка и как на модели Mazda6 загораются фары.
 
-**Языки приложения** · English · Українська · Русский
-
 ![Grand Touring II с включённым дальним светом](docs/01.jpg)
 
-**Beta9 · 0.9.1 · Экспериментальная версия**
+**[Скачать Beta10 · предварительная версия](https://github.com/dmitrybax89/Mazda-Monitor/releases/download/v0.10.0/Mazda-Monitor-Beta10-0.10.0.zip)** · [Beta9](tweaks/mazda-monitor-beta9/README.ru.md)
+
+## Beta10 · 0.10.0 · 13 языков
+
+English · Українська · Русский · Español · Deutsch · Polski · Français · Italiano · Português · Türkçe · Čeština · Română · Nederlands
+
+На «Обзоре» отклоните шайбу вверх, поверните до нужного языка и нажмите. Можно также выбрать **Settings → Language** или нажать код языка на вкладке с данными. Back отменяет выбор.
+
+[Установка и управление](tweaks/mazda-monitor-beta10/README.ru.md) · [Демо для компьютера](tools/preview_beta10.html)
+
+Для демо откройте HTML в распакованной копии репозитория. Данные смоделированы. Проверка на машине ещё не проводилась.
+
+**Beta10 · 0.10.0 · Экспериментальная версия**
 
 Снимки сделаны на компьютере в разрешении 800 × 480 с демонстрационными показаниями. Эту сборку ещё предстоит проверить на автомобиле. Пользуйтесь приложением на стоянке. Ориентируйтесь на предупреждения штатной панели.
 
@@ -40,13 +50,15 @@ Mazda Monitor превращает экран Mazda Connect в дополнит�
 
 [Галерея · 20 снимков](docs/gallery.ru.md)
 
-## Первый запуск
+![Выбор языка](docs/beta10-language.jpg)
 
-1. На странице репозитория выберите **Code → Download ZIP** и распакуйте архив на компьютере. Пройдите [установку с USB](START-RU.txt). Модуль лежит в [tweaks/mazda-monitor-beta9](tweaks/mazda-monitor-beta9/). Готового релизного архива здесь пока нет.
-2. Откройте **Applications → Mazda Monitor beta9**. При первом запуске включены английский язык, км/ч и °C.
-3. На главном экране **дважды отклоните шайбу вверх**. Язык переключается в порядке English → Українська → Русский. Нажатие на шайбу меняет единицы отдельно.
+## Первый запуск Beta10
+
+1. Распакуйте [Mazda-Monitor-Beta10-0.10.0.zip](https://github.com/dmitrybax89/Mazda-Monitor/releases/download/v0.10.0/Mazda-Monitor-Beta10-0.10.0.zip). Скопируйте только папку `mazda-monitor-beta10` в каталог `tweaks` на подготовленной флешке. [Инструкция](START-RU.txt).
+2. После установки откройте **Applications → Mazda Monitor beta10**. По умолчанию включены английский язык, км/ч и °C.
+3. Отклоните шайбу вверх, выберите **Русский** и нажмите на шайбу. Для смены единиц нажмите её ещё раз на «Обзоре».
 4. Отклоните шайбу **вниз** или нажмите шестерёнку. В пункте **Тема** доступны все три приборки. Вращайте шайбу для выбора пункта и нажимайте для изменения значения.
 
-[Все вкладки и настройки](tweaks/mazda-monitor-beta9/README.ru.md) · [Сообщить об ошибке](https://github.com/dmitrybax89/Mazda-Monitor/issues)
+[Все вкладки и настройки](tweaks/mazda-monitor-beta10/README.ru.md) · [Сообщить об ошибке](https://github.com/dmitrybax89/Mazda-Monitor/issues)
 
 Укажите модель, год, регион, версию CMU, тему и шаги для повторения ошибки. Скройте координаты, VIN, название трека и личные данные. Не публикуйте исходные логи и дампы.

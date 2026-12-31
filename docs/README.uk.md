@@ -4,7 +4,7 @@
 
 Mazda Monitor перетворює екран Mazda Connect на додаткову панель приладів. Під час прогрівання видно температуру охолоджувальної рідини, а під час руху — оберти двигуна та передачу, яку вибрала автоматична коробка. Застосунок лише зчитує дані й не змінює налаштувань автомобіля.
 
-**Мови інтерфейсу** · English · Українська · Русский
+**Мови інтерфейсу** · English · Українська · Русский · Español · Deutsch · Polski · Français · Italiano · Português · Türkçe · Čeština · Română · Nederlands
 
 ![Grand Touring II](01.jpg)
 
@@ -18,11 +18,13 @@ Mazda Monitor перетворює екран Mazda Connect на додатко�
 | --- | --- |
 | ![Powertrain X](14.jpg) | ![Minimal](15.jpg) |
 
-На екрані Overview відхиліть шайбу Commander вгору один раз, щоб перейти з англійської на українську. Натисніть шайбу, щоб змінити одиниці вимірювання. Нахил униз відкриває налаштування.
+**Огляд → ↑ → Українська → OK**
+
+**Налаштування → Мова → Українська**
 
 ## Сумісність
 
-**Beta9 · 0.9.1**
+**Beta10 · 0.10.0 · [ZIP](https://github.com/dmitrybax89/Mazda-Monitor/releases/download/v0.10.0/Mazda-Monitor-Beta10-0.10.0.zip)**
 
 Mazda6 Grand Touring 2016 · NA · 2.5 AT · CMU `74.00.324 NA N` · [MZD v74 Tweaks 2.0.0](https://github.com/piotrmocko/mzd-v74-tweaks/tree/2.0.0) · GUI API 2
 
@@ -31,5 +33,5 @@ Mazda6 Grand Touring 2016 · NA · 2.5 AT · CMU `74.00.324 NA N` · [MZD v74 Tw
 | Mazda Monitor | English | Русский |
 | --- | --- | --- |
 | Встановлення з USB | [EN](../START-EN.txt) | [RU](../START-RU.txt) |
-| Керування | [EN](../tweaks/mazda-monitor-beta9/README.md) | [RU](../tweaks/mazda-monitor-beta9/README.ru.md) |
+| Керування | [EN](../tweaks/mazda-monitor-beta10/README.md) | [RU](../tweaks/mazda-monitor-beta10/README.ru.md) |
 | Галерея · 20 | [EN](gallery.md) | [RU](gallery.ru.md) |

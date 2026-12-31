@@ -4,7 +4,7 @@
 
 Mazda Monitor, Mazda Connect ekranını ek bir gösterge paneline dönüştürür. İlk çalıştırmada soğutma sıvısı sıcaklığını, motor devrini ve otomatik şanzımanın seçtiği vitesi görebilirsiniz. Uygulama yalnızca verileri okur ve araç ayarlarını değiştirmez.
 
-**Uygulama dilleri** · English · Українська · Русский
+**Uygulama dilleri** · English · Українська · Русский · Español · Deutsch · Polski · Français · Italiano · Português · Türkçe · Čeština · Română · Nederlands
 
 ![Grand Touring II](01.jpg)
 
@@ -18,11 +18,13 @@ Mazda Monitor, Mazda Connect ekranını ek bir gösterge paneline dönüştürü
 | --- | --- |
 | ![Powertrain X](14.jpg) | ![Minimal](15.jpg) |
 
-Overview ekranında dili değiştirmek için Commander düğmesini yukarı itin. Birimleri değiştirmek için düğmeye basın, ayarları açmak için aşağı itin.
+**Genel bakış → ↑ → Türkçe → OK**
+
+**Ayarlar → Dil → Türkçe**
 
 ## Uyumluluk
 
-**Beta9 · 0.9.1**
+**Beta10 · 0.10.0 · [ZIP](https://github.com/dmitrybax89/Mazda-Monitor/releases/download/v0.10.0/Mazda-Monitor-Beta10-0.10.0.zip)**
 
 Mazda6 Grand Touring 2016 · NA · 2.5 AT · CMU `74.00.324 NA N` · [MZD v74 Tweaks 2.0.0](https://github.com/piotrmocko/mzd-v74-tweaks/tree/2.0.0) · GUI API 2
 
@@ -31,5 +33,5 @@ Diğer modeller, bölgeler ve yazılım sürümleri henüz doğrulanmadı. Görs
 | Mazda Monitor | English | Русский |
 | --- | --- | --- |
 | USB ile kurulum | [EN](../START-EN.txt) | [RU](../START-RU.txt) |
-| Kontroller | [EN](../tweaks/mazda-monitor-beta9/README.md) | [RU](../tweaks/mazda-monitor-beta9/README.ru.md) |
+| Kontroller | [EN](../tweaks/mazda-monitor-beta10/README.md) | [RU](../tweaks/mazda-monitor-beta10/README.ru.md) |
 | Galeri · 20 | [EN](gallery.md) | [RU](gallery.ru.md) |

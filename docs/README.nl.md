@@ -4,7 +4,7 @@
 
 Mazda Monitor maakt van het Mazda Connect-scherm een extra instrumentenpaneel. Bekijk na een koude start de koelvloeistoftemperatuur, het motortoerental en de versnelling die de automaat heeft gekozen. De app leest alleen gegevens en wijzigt geen voertuiginstellingen.
 
-**Talen van de app** · English · Українська · Русский
+**Talen van de app** · English · Українська · Русский · Español · Deutsch · Polski · Français · Italiano · Português · Türkçe · Čeština · Română · Nederlands
 
 ![Grand Touring II](01.jpg)
 
@@ -18,11 +18,13 @@ Mazda Monitor maakt van het Mazda Connect-scherm een extra instrumentenpaneel. B
 | --- | --- |
 | ![Powertrain X](14.jpg) | ![Minimal](15.jpg) |
 
-Duw de Commander-knop op het scherm Overview omhoog om van taal te wisselen. Druk de knop in om de eenheden te wijzigen of duw hem omlaag om de instellingen te openen.
+**Overzicht → ↑ → Nederlands → OK**
+
+**Instellingen → Taal → Nederlands**
 
 ## Compatibiliteit
 
-**Beta9 · 0.9.1**
+**Beta10 · 0.10.0 · [ZIP](https://github.com/dmitrybax89/Mazda-Monitor/releases/download/v0.10.0/Mazda-Monitor-Beta10-0.10.0.zip)**
 
 Mazda6 Grand Touring 2016 · NA · 2.5 AT · CMU `74.00.324 NA N` · [MZD v74 Tweaks 2.0.0](https://github.com/piotrmocko/mzd-v74-tweaks/tree/2.0.0) · GUI API 2
 
@@ -31,5 +33,5 @@ Andere modellen, regio’s en firmwareversies zijn nog niet gecontroleerd. De sc
 | Mazda Monitor | English | Русский |
 | --- | --- | --- |
 | Installatie via USB | [EN](../START-EN.txt) | [RU](../START-RU.txt) |
-| Bediening | [EN](../tweaks/mazda-monitor-beta9/README.md) | [RU](../tweaks/mazda-monitor-beta9/README.ru.md) |
+| Bediening | [EN](../tweaks/mazda-monitor-beta10/README.md) | [RU](../tweaks/mazda-monitor-beta10/README.ru.md) |
 | Galerij · 20 | [EN](gallery.md) | [RU](gallery.ru.md) |

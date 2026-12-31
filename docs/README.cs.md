@@ -4,7 +4,7 @@
 
 Mazda Monitor promění obrazovku Mazda Connect v doplňkový přístrojový panel. Po nastartování můžete sledovat teplotu chladicí kapaliny, otáčky motoru a rychlostní stupeň zařazený automatickou převodovkou. Aplikace pouze čte data a nemění nastavení vozu.
 
-**Jazyky aplikace** · English · Українська · Русский
+**Jazyky aplikace** · English · Українська · Русский · Español · Deutsch · Polski · Français · Italiano · Português · Türkçe · Čeština · Română · Nederlands
 
 ![Grand Touring II](01.jpg)
 
@@ -18,11 +18,13 @@ Mazda Monitor promění obrazovku Mazda Connect v doplňkový přístrojový pan
 | --- | --- |
 | ![Powertrain X](14.jpg) | ![Minimal](15.jpg) |
 
-Na obrazovce Overview vychylte ovladač Commander nahoru pro změnu jazyka. Stisknutím změníte jednotky, vychýlením dolů otevřete nastavení.
+**Přehled → ↑ → Čeština → OK**
+
+**Nastavení → Jazyk → Čeština**
 
 ## Kompatibilita
 
-**Beta9 · 0.9.1**
+**Beta10 · 0.10.0 · [ZIP](https://github.com/dmitrybax89/Mazda-Monitor/releases/download/v0.10.0/Mazda-Monitor-Beta10-0.10.0.zip)**
 
 Mazda6 Grand Touring 2016 · NA · 2.5 AT · CMU `74.00.324 NA N` · [MZD v74 Tweaks 2.0.0](https://github.com/piotrmocko/mzd-v74-tweaks/tree/2.0.0) · GUI API 2
 
@@ -31,5 +33,5 @@ Jiné modely, regiony a verze firmwaru zatím nebyly ověřeny. Snímky zobrazuj
 | Mazda Monitor | English | Русский |
 | --- | --- | --- |
 | Instalace z USB | [EN](../START-EN.txt) | [RU](../START-RU.txt) |
-| Ovládání | [EN](../tweaks/mazda-monitor-beta9/README.md) | [RU](../tweaks/mazda-monitor-beta9/README.ru.md) |
+| Ovládání | [EN](../tweaks/mazda-monitor-beta10/README.md) | [RU](../tweaks/mazda-monitor-beta10/README.ru.md) |
 | Galerie · 20 | [EN](gallery.md) | [RU](gallery.ru.md) |

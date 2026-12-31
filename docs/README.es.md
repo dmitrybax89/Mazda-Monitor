@@ -4,7 +4,7 @@
 
 Mazda Monitor convierte la pantalla de Mazda Connect en un segundo panel de instrumentos. Puedes ver la temperatura del refrigerante al arrancar, las revoluciones del motor y la marcha seleccionada por la caja automática. La aplicación solo lee datos y no cambia los ajustes del vehículo.
 
-**Idiomas de la aplicación** · English · Українська · Русский
+**Idiomas de la aplicación** · English · Українська · Русский · Español · Deutsch · Polski · Français · Italiano · Português · Türkçe · Čeština · Română · Nederlands
 
 ![Grand Touring II](01.jpg)
 
@@ -18,11 +18,13 @@ Mazda Monitor convierte la pantalla de Mazda Connect en un segundo panel de inst
 | --- | --- |
 | ![Powertrain X](14.jpg) | ![Minimal](15.jpg) |
 
-En Overview, mueve el mando Commander hacia arriba para cambiar de idioma. Púlsalo para cambiar las unidades o muévelo hacia abajo para abrir los ajustes.
+**Resumen → ↑ → Español → OK**
+
+**Ajustes → Idioma → Español**
 
 ## Compatibilidad
 
-**Beta9 · 0.9.1**
+**Beta10 · 0.10.0 · [ZIP](https://github.com/dmitrybax89/Mazda-Monitor/releases/download/v0.10.0/Mazda-Monitor-Beta10-0.10.0.zip)**
 
 Mazda6 Grand Touring 2016 · NA · 2.5 AT · CMU `74.00.324 NA N` · [MZD v74 Tweaks 2.0.0](https://github.com/piotrmocko/mzd-v74-tweaks/tree/2.0.0) · GUI API 2
 
@@ -31,5 +33,5 @@ No se han verificado otros modelos, regiones ni versiones de firmware. Las captu
 | Mazda Monitor | English | Русский |
 | --- | --- | --- |
 | Instalación por USB | [EN](../START-EN.txt) | [RU](../START-RU.txt) |
-| Controles | [EN](../tweaks/mazda-monitor-beta9/README.md) | [RU](../tweaks/mazda-monitor-beta9/README.ru.md) |
+| Controles | [EN](../tweaks/mazda-monitor-beta10/README.md) | [RU](../tweaks/mazda-monitor-beta10/README.ru.md) |
 | Galería · 20 | [EN](gallery.md) | [RU](gallery.ru.md) |

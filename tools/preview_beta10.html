@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<base href="../tweaks/mazda-monitor-beta10/assets/">
+<title>Mazda Monitor beta10 • 800 × 480</title>
+<style>
+body{background:#090a0f;color:#f6f7fc;font:16px system-ui;margin:3vh auto;padding:0 12px;max-width:800px}
+header,nav{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+header{justify-content:space-between}h1{font-size:21px}
+span{color:#65dfca;font-size:14px}
+canvas{width:100%;height:auto;display:block;box-shadow:0 0 0 1px #34363b;margin:12px 0 20px}
+button{background:#252830;color:white;border:1px solid #494c55;border-radius:8px;padding:11px 15px;font:inherit}
+button:hover,button:focus{background:#772030}p{color:#b7becb;line-height:1.45}
+</style></head><body>
+<header><h1>Mazda Monitor · Beta10</h1><span>Simulated data / Демо</span></header>
+<canvas id="screen" width="800" height="480"></canvas>
+<nav><button data-key="up">↑</button><button data-key="down">↓</button>
+<button data-key="left">←</button><button data-key="right">→</button>
+<button data-key="rotateLeft">↶</button><button data-key="rotateRight">↷</button>
+<button data-key="select">OK</button><button data-key="back">Back</button>
+<button onclick="location.reload()">↻</button></nav>
+<p>Overview → ↑ → rotate with Q/E → Enter. Esc cancels. You can also tap a name.<br>
+Обзор → ↑ → поворот шайбы клавишами Q/E → Enter. Esc отменяет выбор. Можно нажать на название языка.</p>
+<script>
+(function(){
+    const values = {EngineSpeed:375,VehicleSpeed:0,TransmChangeLeverPosition:1,
+        EngClnt_Te_Actl:130,FuelGaugePosition:126,BrkLevel:0,BrakePressure:0,
+        Headlight_HiBeam_OutputStatus:1,FrontWiper_Relay_OutputStatus:0,
+        DR_IntakeAirTemp:72,'Out-CarTemperature':61};
+    const events = {};
+    const sdk = window.MzdGuiModule = {
+        ready(){},close(){events.Dispose();document.getElementById('screen').style.opacity='.25';},
+        request(group,args,callback){
+            const result={};
+            if(group==='current') Object.keys(values).forEach(k=>result[k]=['int',4,String(values[k])]);
+            setTimeout(()=>callback(null,{group,values:result}),55);
+        }
+    };
+    ['Input','Suspend','Resume','Dispose'].forEach(k=>sdk['on'+k]=fn=>events[k]=fn);
+    document.querySelectorAll('[data-key]').forEach(b=>b.onclick=()=>events.Input(b.dataset.key,'release'));
+    document.addEventListener('keydown',e=>{
+        const action={ArrowUp:'up',ArrowDown:'down',ArrowLeft:'left',ArrowRight:'right',
+            KeyQ:'rotateLeft',KeyE:'rotateRight',Enter:'select',Escape:'back'}[e.code];
+        if(action){e.preventDefault();events.Input(action,'release');}
+    });
+}());
+</script>
+<script src="languages.js"></script><script src="renderer.js"></script><script src="view.js"></script>
+</body></html>

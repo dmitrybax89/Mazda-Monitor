@@ -4,7 +4,7 @@
 
 Mazda Monitor transformă ecranul Mazda Connect într-un panou de bord suplimentar. Poți urmări temperatura lichidului de răcire la pornire, turația motorului și treapta selectată de cutia automată. Aplicația doar citește datele și nu modifică setările mașinii.
 
-**Limbile aplicației** · English · Українська · Русский
+**Limbile aplicației** · English · Українська · Русский · Español · Deutsch · Polski · Français · Italiano · Português · Türkçe · Čeština · Română · Nederlands
 
 ![Grand Touring II](01.jpg)
 
@@ -18,11 +18,13 @@ Mazda Monitor transformă ecranul Mazda Connect într-un panou de bord supliment
 | --- | --- |
 | ![Powertrain X](14.jpg) | ![Minimal](15.jpg) |
 
-Pe ecranul Overview, împinge butonul Commander în sus pentru a schimba limba. Apasă-l pentru a schimba unitățile sau împinge-l în jos pentru a deschide setările.
+**Ansamblu → ↑ → Română → OK**
+
+**Setări → Limbă → Română**
 
 ## Compatibilitate
 
-**Beta9 · 0.9.1**
+**Beta10 · 0.10.0 · [ZIP](https://github.com/dmitrybax89/Mazda-Monitor/releases/download/v0.10.0/Mazda-Monitor-Beta10-0.10.0.zip)**
 
 Mazda6 Grand Touring 2016 · NA · 2.5 AT · CMU `74.00.324 NA N` · [MZD v74 Tweaks 2.0.0](https://github.com/piotrmocko/mzd-v74-tweaks/tree/2.0.0) · GUI API 2
 
@@ -31,5 +33,5 @@ Alte modele, regiuni și versiuni de firmware nu au fost verificate. Capturile f
 | Mazda Monitor | English | Русский |
 | --- | --- | --- |
 | Instalare prin USB | [EN](../START-EN.txt) | [RU](../START-RU.txt) |
-| Comenzi | [EN](../tweaks/mazda-monitor-beta9/README.md) | [RU](../tweaks/mazda-monitor-beta9/README.ru.md) |
+| Comenzi | [EN](../tweaks/mazda-monitor-beta10/README.md) | [RU](../tweaks/mazda-monitor-beta10/README.ru.md) |
 | Galerie · 20 | [EN](gallery.md) | [RU](gallery.ru.md) |
