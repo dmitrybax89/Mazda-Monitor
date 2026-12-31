@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Mazda Monitor beta9</title>
+<style>html,body{margin:0;background:#091019;color:white;overflow:hidden}canvas{display:block}
+@-webkit-keyframes themeA{from{opacity:.45}to{opacity:1}}
+@-webkit-keyframes themeB{from{opacity:.45}to{opacity:1}}
+@keyframes themeA{from{opacity:.45}to{opacity:1}}
+@keyframes themeB{from{opacity:.45}to{opacity:1}}
+.themeA{-webkit-animation:themeA 200ms ease-out;animation:themeA 200ms ease-out}
+.themeB{-webkit-animation:themeB 200ms ease-out;animation:themeB 200ms ease-out}
+@media(prefers-reduced-motion:reduce){.themeA,.themeB{-webkit-animation:none;animation:none}}
+</style></head>
+<body><canvas id="screen" width="800" height="480"></canvas>
+<script src="/data/integration/mzd-gui-runtime/sdk.js"></script>
+<script src="renderer.js"></script><script src="view.js"></script></body></html>
