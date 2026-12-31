@@ -35,3 +35,4 @@ Andere modellen, regio’s en firmwareversies zijn nog niet gecontroleerd. De sc
 | Installatie via USB | [EN](../START-EN.txt) | [RU](../START-RU.txt) |
 | Bediening | [EN](../tweaks/mazda-monitor-beta10/README.md) | [RU](../tweaks/mazda-monitor-beta10/README.ru.md) |
 | Galerij · 20 | [EN](gallery.md) | [RU](gallery.ru.md) |
+| Licentie | [EN](../LICENSE) | [RU](../LICENSE.ru.md) |

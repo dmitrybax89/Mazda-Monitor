@@ -35,3 +35,4 @@ Diğer modeller, bölgeler ve yazılım sürümleri henüz doğrulanmadı. Görs
 | USB ile kurulum | [EN](../START-EN.txt) | [RU](../START-RU.txt) |
 | Kontroller | [EN](../tweaks/mazda-monitor-beta10/README.md) | [RU](../tweaks/mazda-monitor-beta10/README.ru.md) |
 | Galeri · 20 | [EN](gallery.md) | [RU](gallery.ru.md) |
+| Lisans | [EN](../LICENSE) | [RU](../LICENSE.ru.md) |

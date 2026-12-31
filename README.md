@@ -68,3 +68,9 @@ The target is a **2016 Mazda6 Grand Touring**, North America, 2.5 automatic, wit
 [Explore every tab and setting](tweaks/mazda-monitor-beta10/README.md) · [Report a problem](https://github.com/dmitrybax89/Mazda-Monitor/issues)
 
 Include model year, region, CMU version, theme and steps to reproduce. Crop out coordinates, VIN, track information and personal details. Keep raw logs and dumps private.
+
+## License
+
+Free for personal, non-commercial use. You can install the app, modify it privately, share official links and submit pull requests. Selling copies, charging for installation, distributing builds outside the permitted contribution process or publishing a renamed version requires prior written permission. Third-party terms still apply.
+
+[English license](LICENSE) · [Русский](LICENSE.ru.md)
