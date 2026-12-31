@@ -1,8 +1,12 @@
 # Mazda Monitor
 
-**English** · [Русский](README.ru.md) · [USB setup](START-EN.txt) · [Controls](tweaks/mazda-monitor-beta9/README.md) · [Gallery · 20 screenshots](docs/gallery.md)
+**English** · [Русский](README.ru.md) · [Українська](docs/README.uk.md) · [Español](docs/README.es.md) · [Deutsch](docs/README.de.md) · [Polski](docs/README.pl.md) · [Français](docs/README.fr.md) · [Italiano](docs/README.it.md) · [Português](docs/README.pt.md) · [Türkçe](docs/README.tr.md) · [Čeština](docs/README.cs.md) · [Română](docs/README.ro.md) · [Nederlands](docs/README.nl.md)
+
+[USB setup](START-EN.txt) · [Controls](tweaks/mazda-monitor-beta9/README.md) · [Gallery · 20 screenshots](docs/gallery.md)
 
 Turn the Mazda Connect screen into a second instrument panel. Check coolant temperature after a cold start, see which gear the automatic transmission has selected, or watch the lights change on a silver Mazda6.
+
+**App languages** · English · Українська · Русский
 
 ![Grand Touring II with high beams on](docs/01.jpg)
 

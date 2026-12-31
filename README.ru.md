@@ -1,8 +1,12 @@
 # Mazda Monitor
 
-[English](README.md) · **Русский** · [Установка с USB](START-RU.txt) · [Управление](tweaks/mazda-monitor-beta9/README.ru.md) · [Галерея · 20 снимков](docs/gallery.ru.md)
+[English](README.md) · **Русский** · [Українська](docs/README.uk.md) · [Español](docs/README.es.md) · [Deutsch](docs/README.de.md) · [Polski](docs/README.pl.md) · [Français](docs/README.fr.md) · [Italiano](docs/README.it.md) · [Português](docs/README.pt.md) · [Türkçe](docs/README.tr.md) · [Čeština](docs/README.cs.md) · [Română](docs/README.ro.md) · [Nederlands](docs/README.nl.md)
+
+[Установка с USB](START-RU.txt) · [Управление](tweaks/mazda-monitor-beta9/README.ru.md) · [Галерея · 20 снимков](docs/gallery.ru.md)
 
 Mazda Monitor превращает экран Mazda Connect в дополнительную приборку. После холодного запуска видно, как прогревается двигатель, какую передачу выбрала коробка и как на модели Mazda6 загораются фары.
+
+**Языки приложения** · English · Українська · Русский
 
 ![Grand Touring II с включённым дальним светом](docs/01.jpg)
 
